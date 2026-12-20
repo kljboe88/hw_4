@@ -1,0 +1,29 @@
+# Build outputs
+build/
+**/build/
+.gradle/
+out/
+.kotlin/
+
+# IDE
+*.iml
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/queries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+
+# Local configuration and secrets
+local.properties
+**/local.properties
+.env
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JS / Native tooling
+node_modules/
